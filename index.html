@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Legal · Soma</title>
+<meta name="description" content="Privacy Policy and Terms of Use for Soma, in twelve languages.">
+<link rel="stylesheet" href="legal.css">
+<style>
+  .hub-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin: 36px 0 24px;
+  }
+  .hub-card {
+    display: block;
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 22px;
+    padding: 28px 26px 30px;
+    text-decoration: none;
+    color: inherit;
+    transition: transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+  }
+  .hub-card:hover {
+    border-color: var(--primary);
+    transform: translateY(-1px);
+    box-shadow: 0 12px 28px rgba(28,32,30,0.08);
+  }
+  .hub-card .eyebrow {
+    margin-bottom: 8px;
+  }
+  .hub-card h2 {
+    font-family: var(--font-display);
+    font-size: 26px; line-height: 1.1;
+    letter-spacing: -0.02em;
+    margin: 0 0 8px;
+    color: var(--text);
+  }
+  .hub-card p {
+    color: var(--text-2);
+    font-size: 14px; line-height: 1.55;
+    margin: 0 0 16px;
+  }
+  .hub-card .arrow {
+    display: inline-flex; align-items: center; gap: 6px;
+    font-size: 13px; font-weight: 600;
+    color: var(--primary-deep);
+    letter-spacing: 0.01em;
+  }
+
+  .lang-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 20px 0 8px;
+  }
+  .lang-pill {
+    display: flex; align-items: center; gap: 10px;
+    padding: 10px 12px;
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    text-decoration: none;
+    color: var(--text);
+    font-size: 13px;
+    transition: border-color .12s ease, background .12s ease;
+  }
+  .lang-pill:hover {
+    border-color: var(--primary);
+    background: var(--bg-soft);
+  }
+  .lang-pill .flag { font-size: 15px; line-height: 1; }
+  .lang-pill .code { margin-left: auto; font-family: var(--font-mono); font-size: 11px; color: var(--text-3); }
+
+  .hub-section {
+    margin-top: 56px;
+    padding-top: 28px;
+    border-top: 1px solid var(--hairline);
+  }
+  .hub-section h3 {
+    font-size: 12px; font-weight: 700;
+    letter-spacing: 0.14em; text-transform: uppercase;
+    color: var(--text-3);
+    margin: 0 0 6px;
+  }
+  .hub-section p.intro {
+    color: var(--text-2);
+    font-size: 15px; margin: 0 0 10px;
+  }
+
+  @media (max-width: 540px) {
+    .hub-grid { grid-template-columns: 1fr; }
+    .lang-grid { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <a class="brand" href="index.html">
+      <span class="dot" aria-hidden="true"></span>
+      <span>Soma</span>
+    </a>
+    <span class="crumb">Legal</span>
+    <div class="spacer"></div>
+    <div class="doc-tabs">
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+  <div class="eyebrow">Legal</div>
+  <h1 class="title">Plain-language policies for an app that respects you.</h1>
+  <p class="lede">Two documents, twelve languages. Pick the one you'd like to read — or jump straight to your locale below. Everything is also linked from inside the app, in <em>Profile → Privacy</em>.</p>
+
+  <div class="hub-grid">
+    <a class="hub-card" href="privacy.html">
+      <div class="eyebrow">Privacy Policy</div>
+      <h2>What we process, what we never see.</h2>
+      <p>Body measurements stay on your iPhone. Apple Health is optional. We don't sell data. Everything you can do about it, written in plain words.</p>
+      <span class="arrow">Read the Privacy Policy →</span>
+    </a>
+    <a class="hub-card" href="terms.html">
+      <div class="eyebrow">Terms of Use</div>
+      <h2>The rules of the road.</h2>
+      <p>What Soma is and isn't, how the Soma+ subscription works, what we promise, and the bits that limit our liability.</p>
+      <span class="arrow">Read the Terms of Use →</span>
+    </a>
+  </div>
+
+  <section class="hub-section">
+    <h3>Privacy Policy · jump to your language</h3>
+    <p class="intro">Twelve fully translated versions. The same content everywhere — your country's data-protection law referenced where relevant.</p>
+    <div class="lang-grid" id="grid-privacy"></div>
+  </section>
+
+  <section class="hub-section">
+    <h3>Terms of Use · jump to your language</h3>
+    <p class="intro">Same twelve languages. The Apple-specific clauses and consumer-protection carve-outs apply regardless of locale.</p>
+    <div class="lang-grid" id="grid-terms"></div>
+  </section>
+
+  <section class="hub-section">
+    <h3>Get in touch</h3>
+    <p class="intro">For privacy requests, write to <a href="mailto:pavlo.tanaiev@gmail.com">pavlo.tanaiev@gmail.com</a>. For support or terms questions, <a href="mailto:pavlo.tanaiev@gmail.com">pavlo.tanaiev@gmail.com</a>. We answer within 30 days.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="inner">
+    <span>© 2026 Soma.</span>
+    <a href="terms.html">Terms of Use</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <span style="flex:1"></span>
+    <span>Version 1.0 · May 22, 2026</span>
+  </div>
+</footer>
+
+<script src="i18n-meta.js"></script>
+<script>
+  // Build the per-locale jump grids.
+  function buildGrid(elId, doc) {
+    const root = document.getElementById(elId);
+    window.LEGAL_LOCALES.forEach((loc) => {
+      const a = document.createElement("a");
+      a.className = "lang-pill";
+      a.href = `${doc}.html#lang=${loc.code}`;
+      a.innerHTML = `<span class="flag">${loc.flag}</span><span class="name">${loc.name}</span><span class="code">${loc.code}</span>`;
+      root.appendChild(a);
+    });
+  }
+  buildGrid("grid-privacy", "privacy");
+  buildGrid("grid-terms", "terms");
+</script>
+
+</body>
+</html>
